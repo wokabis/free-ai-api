@@ -9,10 +9,10 @@ import { Payload } from '@/lib/payload/types';
  */
 export const payload: Payload = {
   global: {
-    title: 'Wokabi Simon\'s Notes',
-    description: 'Welcome to capture, organize & share knowledge',
+    title: 'Free AI APIs',
+    description: 'The best free and completely anonymous free AI APIs reference',
     favicon: '/favicon.svg',
-    baseUrl: 'https://wokabis.github.io/d',
+    baseUrl: 'https://wokabis.github.io/free-ai-api',
     /** 
      * 'path' gives readable, indexable URLs (/guides/writing).
      * 'hash' gives opaque ones (/a3f2e9d1-...), hiding the structure at the

@@ -22,7 +22,7 @@ export default function Home() {
             />
           </svg>
           <h2 className="text-2xl font-semibold text-gray-900 dark:text-gray-100 mb-3">
-            Welcome to Documentation
+            Welcome to Free AI APIs reference
           </h2>
           <p className="text-gray-600 dark:text-gray-400">
             Select a page from the sidebar to get started, or click the + button to open a new tab.
