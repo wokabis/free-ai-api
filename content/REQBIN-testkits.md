@@ -17,6 +17,9 @@ REQBIN TESTKITS
 
 5. Github update repo
 - https://reqbin.com/yfgjriho
+- rename repo <https://reqbin.com/cpqvaez0>
+- change visibility <https://reqbin.com/klw0syrbrl>
+- rename branch <
 
 6. Github delete repo
 - https://reqbin.com/yf4n8bqu
@@ -24,8 +27,10 @@ REQBIN TESTKITS
 7. Resend
 - <https://reqbin.com/mzezo71s>
 
-8. 
+8. APIsFreeLLM AI API (anonymous)
+<https://reqbin.com/unt7chao>
+<https://api.apisfreellm.com/ask?q=hello+what+is+the+meaning+of+life>
 
-
+9. 
 
 
