@@ -19,7 +19,7 @@ REQBIN TESTKITS
 - https://reqbin.com/yfgjriho
 - rename repo <https://reqbin.com/cpqvaez0>
 - change visibility <https://reqbin.com/klw0syrbrl>
-- rename branch <
+- Github Pages Deployment from Actions <https://reqbin.com/hg7uizn6>
 
 6. Github delete repo
 - https://reqbin.com/yf4n8bqu
